@@ -1,0 +1,15 @@
+{
+  "name": "MacTool-3.3.0-source.",
+  "type": "android",
+  "sizeBytes": 312636,
+  "fileCount": 43,
+  "languages": ["Java"],
+  "buildFiles": ["app/build.gradle", "build.gradle", "gradlew", "settings.gradle"],
+  "buildSystem": "Gradle Wrapper",
+  "buildReason": "إضافة Android في ملفات Gradle، AndroidManifest.xml (app/src/main/AndroidManifest.xml)، settings.gradle في الجذر، gradlew في الجذر، build.gradle في الجذر، Gradle Wrapper مكتمل",
+  "preflightChecks": ["التحقق من نوع المشروع وملفات التعريف", "التحقق من AndroidManifest.xml وإعدادات Gradle", "التحقق من اكتمال Gradle Wrapper وصلاحيته", "تحديد نسخة Java وGradle وAndroid SDK المناسبة", "البناء ثم التحقق من سلامة APK", "استبعاد أسماء ملفات الاعتماد المعروفة قبل الرفع", "مشاريع فرعية مكتشفة: java@.، java@app"],
+  "sourceFiles": 11,
+  "testFiles": 0,
+  "intelligenceScore": 100,
+  "buildCommand": "./gradlew assembleDebug"
+}
